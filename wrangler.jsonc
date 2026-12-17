@@ -1,0 +1,15 @@
+{
+  "name": "distributed-mobility-feed-registry",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist"
+  },
+  "previews": {
+    "vars": {
+      "ENVIRONMENT": "preview"
+    }
+  },
+  "build": {
+    "command": "cp -r json-schema dist/"
+  }
+}
